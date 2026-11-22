@@ -270,7 +270,7 @@ fn generic_build(lib_path: Option<String>) {
             println!("cargo:rustc-link-lib=c++");
             println!("cargo:rustc-link-lib=c++abi");
         } else if target_os == "android" {
-            println!("cargo:rustc-link-lib=static=c++_static");
+            println!("cargo:rustc-link-lib=dylib=c++_shared");
         } else if target_os == "windows" {
             // Windows system libraries required by TDLib
             println!("cargo:rustc-link-lib=psapi");
